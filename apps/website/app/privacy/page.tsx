@@ -14,7 +14,7 @@ export default function PrivacyPage() {
   return (
     <div className="mx-auto max-w-content pb-16 pt-16 md:pt-24">
       <h1 className="display">Privacy policy</h1>
-      <p className="mt-4 font-sans text-sm text-text-muted">Last updated 27 September 2026</p>
+      <p className="mt-4 font-sans text-sm text-text-muted">Last updated 30 November 2026</p>
 
       <div className="prose mt-10">
         <p>
@@ -125,9 +125,16 @@ export default function PrivacyPage() {
           <li>To meet legal obligations</li>
         </ul>
         <p>
-          I don&apos;t use your data for advertising, sell it or share it with anyone for
-          their own marketing, and I don&apos;t use it to contact you unless you have
-          contacted me first.
+          I don&apos;t use your data for advertising, and I don&apos;t sell it or share it
+          with anyone for their own marketing.
+        </p>
+        <p>
+          Sometimes I write to a business first, at the contact address it publishes on its
+          own website, to point out a visible problem with that website and offer my help. For
+          that I keep only the business&apos;s name, that published address and my note of what
+          its public page showed. I follow up at most three times. If you reply &quot;no
+          thanks&quot; (or anything like it), I stop at once and keep the address only on a
+          do-not-contact list, so you aren&apos;t contacted again.
         </p>
 
         <h2>3. Legal basis and consent</h2>
